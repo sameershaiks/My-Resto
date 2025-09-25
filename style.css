@@ -1,0 +1,62 @@
+ body.index-page {
+  margin: 0;
+  min-height: 100vh;
+  background-image:url('image background.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;      
+  background-position: center; 
+animation: bgmove 20s  infinite alternate;
+display: flex;
+justify-content: center;
+align-items: center;
+} 
+
+.index-page #card{
+  background: #1f960a;
+       width: 370px;
+       min-height: 500 px;
+      margin: 0 auto;
+     padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgb(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+skills-list {
+  margin: 30px auto;
+  max-width: 600px;
+  text-align: left;
+  font-size: 18px;
+}
+
+.skills-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  margin: 8px 0;
+}
+mark {
+  background-color: yellow;
+  font-weight: bold;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+.view-project {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #2575fc;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.view-project:hover {
+  background: #1a4fb0;
+}
+
